@@ -29,6 +29,22 @@ erDiagram
         string Model
         int Customer_ID FK
     }
+        SERVICE {
+        int Service_ID PK
+        string Service_Type
+        decimal Price
+    }
+    CUSTOMER_SERVICE {
+        int Customer_Service_ID PK
+        date Request_Date
+        string Status
+        string Service_Desc
+        string Remarks
+        string Registration_No FK
+        int Service_ID FK
+    }
+        VEHICLE ||--o{ CUSTOMER_SERVICE : "receives"
+        SERVICE ||--o{ CUSTOMER_SERVICE : "appears"
 ```
 
 ## Credits
