@@ -45,6 +45,22 @@ erDiagram
     }
         VEHICLE ||--o{ CUSTOMER_SERVICE : "receives"
         SERVICE ||--o{ CUSTOMER_SERVICE : "appears"
+            EMPLOYEE {
+        int Employee_ID PK
+        string First_Name
+        string Last_Name
+        string Job_Desc
+        int Manager_ID FK
+    }
+    SERVICE_VEHICLE {
+        int Service_Vehicle_ID PK
+        int Employee_ID FK
+        int Customer_Service_ID FK
+        int Duration_Minutes
+        string Notes
+    }
+        EMPLOYEE ||--o{ SERVICE_VEHICLE : "performs"
+    CUSTOMER_SERVICE ||--o{ SERVICE_VEHICLE : "is assigned"
 ```
 
 ## Credits
