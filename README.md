@@ -7,7 +7,7 @@ A car wash needs to be able to keep track of all vehicles serviced as well as th
 1. A customer may register one or many vehicles. Each vehicle belongs to one and only one customer.
 2. An employee may service zero or many vehicles. A vehicle may be serviced by zero or many employees.
 3. A customer may request zero or many services. A service may be requested by zero or many customers. Each request is for one vehicle.
-4. A manager manages one or many employees. Each employee has one and only one manager.
+4. Each employee has at most one manager. A manager manages one or many employees.
 5. A customer may receive zero or many receipts. Each receipt is issued to one and only one customer.
 
 ## ERD
@@ -42,6 +42,7 @@ erDiagram
         string Remarks
         string Registration_No FK
         int Service_ID FK
+       int Invoice_No FK
     }
         VEHICLE ||--o{ CUSTOMER_SERVICE : "receives"
         SERVICE ||--o{ CUSTOMER_SERVICE : "appears"
@@ -61,6 +62,13 @@ erDiagram
     }
         EMPLOYEE ||--o{ SERVICE_VEHICLE : "performs"
     CUSTOMER_SERVICE ||--o{ SERVICE_VEHICLE : "is assigned"
+    EMPLOYEE |o--o{ EMPLOYEE : "manages"
+        RECEIPT {
+        int Invoice_No PK
+        datetime Transaction_Date
+        decimal Total_Amount
+        int Customer_ID FK
+    }
 ```
 
 ## Credits
