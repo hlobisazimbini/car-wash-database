@@ -11,7 +11,25 @@ A car wash needs to be able to keep track of all vehicles serviced as well as th
 5. A customer may receive zero or many receipts. Each receipt is issued to one and only one customer.
 
 ## ERD
-Coming soon.
+```mermaid
+erDiagram
+    CUSTOMER ||--|{ VEHICLE : registers
+    CUSTOMER {
+        int Customer_ID PK
+        string First_Name
+        string Last_Name
+        string Phone_Number
+        string Email
+        string Address
+    }
+    VEHICLE {
+        string Registration_No PK
+        string Vehicle_Type
+        string Brand
+        string Model
+        int Customer_ID FK
+    }
+```
 
 ## Credits
 This started as a group project for Information Systems 2.2, completed with P.K Lesupi,	M.L Mano,	O.L Mashele, L.B Mkhwanazi,	P.T Mnisi, S Ntshalintshali, L.V Tshabalala, M Tshoane
