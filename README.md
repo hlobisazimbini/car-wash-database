@@ -9,6 +9,7 @@ A car wash needs to be able to keep track of all vehicles serviced as well as th
 3. A customer may request zero or many services. A service may be requested by zero or many customers. Each request is for one vehicle.
 4. Each employee has at most one manager. A manager manages one or many employees.
 5. A customer may receive zero or many receipts. Each receipt is issued to one and only one customer.
+6. A receipt covers one or many service requests. An unpaid request has no receipt yet.
 
 ## ERD
 ```mermaid
@@ -69,6 +70,8 @@ erDiagram
         decimal Total_Amount
         int Customer_ID FK
     }
+        CUSTOMER ||--o{ RECEIPT : "receives"
+    RECEIPT |o--|{ CUSTOMER_SERVICE : "covers"
 ```
 
 ## Credits
