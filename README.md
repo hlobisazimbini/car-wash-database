@@ -79,6 +79,8 @@ erDiagram
 
 ### Level 0 (context diagram)
 ![Car wash level 0 DFD](diagrams/dfd-level-0.png)
+### Level 1
+![Car wash level 1 DFD](diagrams/dfd-level-1.png)
 
 ## Credits
 This started as a group project for Information Systems 2.2, completed with P.K Lesupi,	M.L Mano,	O.L Mashele, L.B Mkhwanazi,	P.T Mnisi, S Ntshalintshali, L.V Tshabalala, M Tshoane
