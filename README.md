@@ -73,6 +73,8 @@ erDiagram
         CUSTOMER ||--o{ RECEIPT : "receives"
     RECEIPT |o--|{ CUSTOMER_SERVICE : "covers"
 ```
+## Use case diagram
+![Car wash use case diagram](diagrams/use-case-diagram.png)
 
 ## Credits
 This started as a group project for Information Systems 2.2, completed with P.K Lesupi,	M.L Mano,	O.L Mashele, L.B Mkhwanazi,	P.T Mnisi, S Ntshalintshali, L.V Tshabalala, M Tshoane
