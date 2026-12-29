@@ -75,6 +75,10 @@ erDiagram
 ```
 ## Use case diagram
 ![Car wash use case diagram](diagrams/use-case-diagram.png)
+## Data flow diagrams
+
+### Level 0 (context diagram)
+![Car wash level 0 DFD](diagrams/dfd-level-0.png)
 
 ## Credits
 This started as a group project for Information Systems 2.2, completed with P.K Lesupi,	M.L Mano,	O.L Mashele, L.B Mkhwanazi,	P.T Mnisi, S Ntshalintshali, L.V Tshabalala, M Tshoane
